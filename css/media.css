@@ -1,0 +1,347 @@
+@media (max-width: 640px) {
+.home .container{
+    display: flex;
+    flex-direction: column;
+}
+.home::before{
+    display: none;
+}
+.home .left-side{
+    position: relative;
+}
+.home .left-side::after{
+  content: "";
+  background-color: rgba(255, 0, 0, 0.135);
+  width: 100px;
+height: 100px;
+top: -40px;
+right: 40px;
+z-index: 3;
+transform: rotate(40deg);
+position: absolute;
+}
+.home .buttoms{
+    padding-bottom: 60px;
+}
+.home .right-side .hero-img{
+    transform: none;
+
+}
+ .home .right-side .hero-img:hover{
+    transform: scale(1.02) ;
+ }
+ /* ARTICLE */
+.latest_articles .container{
+    display: flex;
+    flex-direction: column;
+  
+}
+.home .right-side::before{
+    display: none;
+}
+
+ .latest_articles .fresh_content{
+display: none;
+ }
+  .latest_articles .left_side .image_article{
+    width: 50%;
+  }
+   .latest_articles .left_side .item{
+    flex-direction: column;
+  width: 95%;
+   }
+   .latest_articles .left_side .extra{
+    flex-direction: column;
+margin-left: 40px;
+   }
+   .latest_articles .left_side .extra .date{
+    margin-left: 1px;
+   }
+   .latest_articles .right_side{
+         margin-left: 0;
+         margin-right: 10px;
+            width: 100%;
+   }
+   .latest_articles .right_side .trending{
+    width: 100%;
+
+   }
+   .latest_articles .right_side .categories{
+    width: 100%;
+    
+   }
+   .authors .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   }
+   .authors .role .founder{
+    left: 110px;
+   }
+    .authors .role .lead{
+    left: 140px;
+   }
+    .authors .role .viral{
+    left: 140px;
+   }
+   .application .container{
+    display: flex;
+    flex-direction: column;
+}
+.application .header h2{
+    font-size: 39px;
+}
+.application .header span{
+    font-size: 16px;
+}
+.application .left_side .content {
+    margin-right: 10px;
+}
+.application .left_side .content br{
+    display: none;
+}
+.application .left_side .highlight{
+    padding-right: 10px;
+}
+.application .left_side .highlight br{
+    display: none;
+}
+.application .left_side .buttom-1{
+    margin-bottom: 40px;
+}
+.application .right_side .review{
+margin-left: 10px;
+}
+.application .right_side .review h3{
+    margin-left: 40px;
+    font-size: 28px;
+}
+.application .highlight .true_sign{
+        width: 45px;
+    height: 40px;
+}
+.application .highlight .true_sign::before{
+    left: 8px;
+top: 7px;
+}
+.application .highlight .discord{
+    width: 50px;
+    height: 45px;
+}
+.application .highlight .discord::before{
+
+    left: 8px;
+top: 9px;
+}
+.footer .left_side{
+    margin-left: 0;
+}
+.footer .upper{
+flex-direction: column;
+margin-left: 20px;
+}
+.footer .lower{
+    flex-direction: column;
+ 
+}
+.footer .lower .left{
+    margin-top: 20px;
+    font-size: 17px;
+}
+.footer .lower .right{
+   font-size: 15px; 
+   
+}
+.nav .container{
+    padding: 10px 5px 10px 2px;
+}
+.nav .middle {
+    display: none;
+}
+
+  .nav .right .app {
+    display: none;
+  }
+
+  .nav .middle {
+    display: none;
+  }
+
+  .nav .right .menu {
+    display: block;
+  }
+}
+@media (min-width: 641px) and (max-width: 1023px){
+
+    .home .container{
+    display: flex;
+    flex-direction: column;
+      position: relative;
+}
+.home::before{
+    display: none;
+}
+.home .container::after{
+  content: "";
+  background-color: rgba(255, 0, 0, 0.135);
+  width: 100px;
+height: 100px;
+top: -20px;
+right: 100px;
+z-index: 3;
+transform: rotate(40deg);
+position: absolute;
+}
+  .home .right-side::before{
+display: none;
+  }
+.home .buttoms{
+    padding-bottom: 40px;
+}
+.home .right-side .hero-img{
+    transform: none;
+}
+ .home .right-side .hero-img:hover{
+    transform: scale(1.02) ;
+ }
+ /* ARTICLE */
+.latest_articles .container{
+    display: flex;
+    flex-direction: column;
+}
+
+ .latest_articles .fresh_content{
+display: none;
+ }
+  .latest_articles .left_side .image_article{
+    width: 50%;
+  }
+   .latest_articles .left_side .item{
+    flex-direction: column;
+      width: 95%;
+   }
+   .latest_articles .left_side .extra{
+    flex-direction: column;
+margin-left: 40px;
+   }
+   .latest_articles .left_side .extra .date{
+    margin-left: 1px;
+   }
+      .latest_articles .right_side{
+        margin-top: 20px;
+          margin-left: 0;
+            width: 100%;
+      }
+   .latest_articles .right_side .trending{
+      width: 100%;
+
+   }
+   .latest_articles .right_side .categories{
+    width: 100%;
+    
+   }
+   .authors .container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   }
+   .authors .role .founder{
+    left: 180px;
+   }
+    .authors .role .lead{
+    left: 180px;
+   }
+    .authors .role .viral{
+    left: 180px;
+   }
+   .application .container{
+    display: flex;
+    flex-direction: column;
+}
+.application .header h2{
+    font-size: 39px;
+}
+.application .header span{
+    font-size: 16px;
+}
+.application .left_side .content {
+    margin-right: 10px;
+}
+.application .left_side .content br{
+    display: none;
+}
+.application .left_side .highlight{
+    padding-right: 10px;
+}
+.application .left_side .highlight br{
+    display: none;
+}
+.application .left_side .buttom-1{
+    margin-bottom: 40px;
+}
+.application .right_side .review{
+margin-left: 10px;
+}
+.application .right_side .review h3{
+    margin-left: 40px;
+    font-size: 28px;
+}
+.application .highlight .true_sign{
+        width: 45px;
+    height: 40px;
+}
+.application .highlight .true_sign::before{
+    left: 8px;
+top: 7px;
+}
+.application .highlight .discord{
+    width: 50px;
+    height: 45px;
+}
+.application .highlight .discord::before{
+
+    left: 8px;
+top: 9px;
+}
+.footer .upper{
+    margin-left: 0;
+    width: 100%;
+    overflow: hidden;
+}
+.footer .left_side{
+    width: 100%;
+    flex: none;
+     
+}
+
+.footer .middle{
+    flex: 1;
+}
+.footer .right_side{
+    flex: 1;
+
+}
+
+ .footer .lower{
+    flex-direction: column;
+ }
+ .footer .lower .left{
+  padding-left: 20px;
+ }
+.footer .lower .right{
+    margin: auto;
+}
+.nav .middle {
+    display: none;
+}
+
+.nav .right .app {
+  display: none;
+}
+.nav .right .menu {
+  display: flex;  
+}
+
+
+ 
+}
